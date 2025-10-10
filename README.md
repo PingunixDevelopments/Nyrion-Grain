@@ -1,6 +1,6 @@
 # Grain (Nyrion)
 
-Grain is a modern, high-performance command-line interface built under the name Nyrion to redefine how developers and system operators interact with their machines. Designed as a powerful alternative to traditional shells like Bash, Zsh, or PowerShell, Grain offers a clean syntax, blazing-fast execution, and a modular architecture that adapts to your workflow.
+Grain is a modern, high-performance command-line interface built under the name Nyrion to redefine how developers and system operators interact with their machines. Designed as a powerful alternative to traditional shells like Bash, Zsh, WSL, or PowerShell, Grain offers a clean syntax, blazing-fast execution, and a modular architecture that adapts to your workflow.
 Latest Release: LTA v10.5 + LTAcore v0.8
 
 **This release marks a major milestone:**
